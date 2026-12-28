@@ -1,0 +1,13 @@
+{
+  "scope": "synthetic demonstration; not regulatory certification",
+  "input_sha256": "c03d2192773a35cba76d98d4242433add68aa118828e28db232c35fb84243a00",
+  "records": 1000,
+  "passed": 946,
+  "flagged": 54,
+  "rule_counts": {
+    "kyc_not_verified": 19,
+    "large_amount_pending_approval": 5,
+    "nonpositive_amount": 15,
+    "unsupported_currency": 17
+  }
+}
